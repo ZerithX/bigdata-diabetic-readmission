@@ -11,9 +11,9 @@ __pycache__/
 dataset/*.zip
 
 # Output staging besar hasil eksekusi PDI lokal (cukup simpan sampel & log bukti)
-pentaho/output/*.csv
-pentaho/output/*.json
-!pentaho/output/.gitkeep
+pentaho/staging/*.csv
+pentaho/staging/*.json
+!pentaho/staging/.gitkeep
 
 # Temporary Pentaho / Java files
 *.log.tmp
