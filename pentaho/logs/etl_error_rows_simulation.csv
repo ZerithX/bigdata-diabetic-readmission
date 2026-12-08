@@ -1,11 +1,11 @@
 error_timestamp,encounter_id,patient_nbr,time_in_hospital,num_lab_procedures,num_medications,readmitted,error_count,error_fields,error_codes,error_descriptions
-2026-12-08 21:40:57,99900001,55629189,INVALID,59,18,>30,1,time_in_hospital,ERR_TIME_HOSP,time_in_hospital harus angka bulat antara 1 sampai 14 hari
-2026-12-08 21:40:57,99900002,55629189,-3,59,18,>30,1,time_in_hospital,ERR_TIME_HOSP,time_in_hospital harus angka bulat antara 1 sampai 14 hari
-2026-12-08 21:40:57,99900003,55629189,99,59,18,>30,1,time_in_hospital,ERR_TIME_HOSP,time_in_hospital harus angka bulat antara 1 sampai 14 hari
-2026-12-08 21:40:57,,55629189,3,59,18,>30,1,encounter_id,ERR_ENC_ID,encounter_id wajib bilangan bulat positif
-2026-12-08 21:40:57,ERR00005,55629189,4,59,18,>30,1,encounter_id,ERR_ENC_ID,encounter_id wajib bilangan bulat positif
-2026-12-08 21:40:57,99900006,55629189,3,ABC,18,>30,1,num_lab_procedures,ERR_LAB_PROC,num_lab_procedures harus bilangan bulat >= 0
-2026-12-08 21:40:57,99900007,55629189,3,-10,18,>30,1,num_lab_procedures,ERR_LAB_PROC,num_lab_procedures harus bilangan bulat >= 0
-2026-12-08 21:40:57,99900008,55629189,3,59,TEN,>30,1,num_medications,ERR_NUM_MED,num_medications harus bilangan bulat >= 0
-2026-12-08 21:40:57,99900009,55629189,3,59,18,MAYBE,1,readmitted,ERR_READMITTED,"readmitted harus salah satu dari NO, >30, atau <30"
-2026-12-08 21:40:57,99900010,55629189,3,59,18,,1,readmitted,ERR_READMITTED,"readmitted harus salah satu dari NO, >30, atau <30"
+2026-12-08 22:11:35,99900001,55629189,INVALID,59,18,>30,1,time_in_hospital,ERR_TIME_HOSP,time_in_hospital harus angka bulat antara 1 sampai 14 hari
+2026-12-08 22:11:35,99900002,55629189,-3,59,18,>30,1,time_in_hospital,ERR_TIME_HOSP,time_in_hospital harus angka bulat antara 1 sampai 14 hari
+2026-12-08 22:11:35,99900003,55629189,99,59,18,>30,1,time_in_hospital,ERR_TIME_HOSP,time_in_hospital harus angka bulat antara 1 sampai 14 hari
+2026-12-08 22:11:35,,55629189,3,59,18,>30,1,encounter_id,ERR_ENC_ID,encounter_id wajib bilangan bulat positif
+2026-12-08 22:11:35,ERR00005,55629189,4,59,18,>30,1,encounter_id,ERR_ENC_ID,encounter_id wajib bilangan bulat positif
+2026-12-08 22:11:35,99900006,55629189,3,ABC,18,>30,1,num_lab_procedures,ERR_LAB_PROC,num_lab_procedures harus bilangan bulat >= 0
+2026-12-08 22:11:35,99900007,55629189,3,-10,18,>30,1,num_lab_procedures,ERR_LAB_PROC,num_lab_procedures harus bilangan bulat >= 0
+2026-12-08 22:11:35,99900008,55629189,3,59,TEN,>30,1,num_medications,ERR_NUM_MED,num_medications harus bilangan bulat >= 0
+2026-12-08 22:11:35,99900009,55629189,3,59,18,MAYBE,1,readmitted,ERR_READMITTED,"readmitted harus salah satu dari NO, >30, atau <30"
+2026-12-08 22:11:35,99900010,55629189,3,59,18,,1,readmitted,ERR_READMITTED,"readmitted harus salah satu dari NO, >30, atau <30"
