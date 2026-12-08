@@ -202,13 +202,13 @@ Jalankan database/01_mysql_schema.sql terlebih dahulu sebelum eksekusi.</note>
   </notepads>
   <connection>
     <name>MySQL_Hospital_Readmission</name>
-    <server>${MYSQL_HOST}</server>
+    <server>127.0.0.1</server>
     <type>MYSQL</type>
     <access>Native</access>
-    <database>${MYSQL_DB}</database>
-    <port>${MYSQL_PORT}</port>
-    <username>${MYSQL_USER}</username>
-    <password>${MYSQL_PASS}</password>
+    <database>db_hospital_readmission</database>
+    <port>3306</port>
+    <username>root</username>
+    <password>Encrypted </password>
     <servername/>
     <data_tablespace/>
     <index_tablespace/>
@@ -222,7 +222,7 @@ Jalankan database/01_mysql_schema.sql terlebih dahulu sebelum eksekusi.</note>
       <attribute><code>FORCE_IDENTIFIERS_TO_LOWERCASE</code><attribute>N</attribute></attribute>
       <attribute><code>FORCE_IDENTIFIERS_TO_UPPERCASE</code><attribute>N</attribute></attribute>
       <attribute><code>IS_CLUSTERED</code><attribute>N</attribute></attribute>
-      <attribute><code>PORT_NUMBER</code><attribute>${MYSQL_PORT}</attribute></attribute>
+      <attribute><code>PORT_NUMBER</code><attribute>3306</attribute></attribute>
       <attribute><code>PRESERVE_RESERVED_WORD_CASE</code><attribute>Y</attribute></attribute>
       <attribute><code>QUOTE_ALL_FIELDS</code><attribute>N</attribute></attribute>
       <attribute><code>STREAM_RESULTS</code><attribute>Y</attribute></attribute>

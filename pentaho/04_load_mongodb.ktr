@@ -285,13 +285,13 @@ Truncate collection aktif + indeks otomatis (encounter_id unique, patient_nbr, r
     <use_connection_string>N</use_connection_string>
     <use_legacy_options>Y</use_legacy_options>
     <connection_string/>
-    <mongo_host>${MONGO_HOST}</mongo_host>
-    <mongo_port>${MONGO_PORT}</mongo_port>
+    <mongo_host>127.0.0.1</mongo_host>
+    <mongo_port>27017</mongo_port>
     <use_all_replica_members>N</use_all_replica_members>
     <auth_mech/>
     <auth_kerberos>N</auth_kerberos>
-    <mongo_db>${MONGO_DB}</mongo_db>
-    <mongo_collection>${MONGO_COLLECTION}</mongo_collection>
+    <mongo_db>db_hospital_readmission</mongo_db>
+    <mongo_collection>patient_medication_profiles</mongo_collection>
     <batch_insert_size>1000</batch_insert_size>
     <connect_timeout/>
     <socket_timeout/>
