@@ -23,9 +23,14 @@ project-bigdata-kesehatan/
 │   └── data_contract.md               # Kontrak skema MySQL, MongoDB & aturan ETL
 ├── scripts/
 │   └── prepare_etl_inputs.py          # Skrip konversi JSON & pembuat data uji
-├── pentaho/                           # [Anggota 2 & 3] File .ktr, .kjb, logs, output staging
+├── pentaho/                           # [Anggota 2 & 3] Medallion 4-Stage ETL (.ktr & .kjb)
+│   ├── 01_extract_integrate.ktr       # [Anggota 2] Raw -> Bronze (Extract CSV + 3 JSON & Stream Lookup)
+│   ├── 02_validate_clean_split.ktr    # [Anggota 2] Bronze -> Silver (Validator + Error Handling, Filter, Missing Values, Split)
+│   ├── 03_load_mysql.ktr              # [Anggota 3] Silver -> Gold SQL (Load ke MySQL patient_encounters)
+│   ├── 04_load_mongodb.ktr            # [Anggota 3] Silver -> Gold NoSQL (Load ke MongoDB patient_medication_profiles)
+│   ├── job_etl_hospital_readmission.kjb # [Anggota 3] Orkestrasi sekuensial 01 -> 02 -> 03 -> 04 + Built-in Scheduler
 │   ├── logs/                          # Error log & audit filter
-│   └── output/                        # File staging lokal (diabaikan Git)
+│   └── staging/                       # Checkpoint Bronze & Silver CSV (diabaikan Git)
 ├── hadoop/                            # [Anggota 4] mapper.py & reducer.py
 ├── database/                          # [Anggota 3 & 4] Skrip SQL MySQL & query MongoDB
 ├── laporan/                           # [Anggota 1] Dokumen laporan akhir
