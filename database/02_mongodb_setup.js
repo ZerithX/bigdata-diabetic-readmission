@@ -17,10 +17,11 @@ if (!hospitalDb.getCollectionNames().includes(colName)) {
 }
 
 // Indeks kunci penghubung (encounter_id, patient_nbr) & field analitik utama
-hospitalDb[colName].createIndex({ encounter_id: 1 }, { unique: true, name: "idx_encounter_id_unique" });
-hospitalDb[colName].createIndex({ patient_nbr: 1 }, { name: "idx_patient_nbr" });
-hospitalDb[colName].createIndex({ readmitted: 1 }, { name: "idx_readmitted" });
-hospitalDb[colName].createIndex({ A1Cresult: 1, readmitted: 1 }, { name: "idx_a1c_readmitted" });
+// Menggunakan nama indeks default MongoDB agar 100% idempoten dengan PDI MongoDbOutput
+hospitalDb[colName].createIndex({ encounter_id: 1 }, { unique: true });
+hospitalDb[colName].createIndex({ patient_nbr: 1 });
+hospitalDb[colName].createIndex({ readmitted: 1 });
+hospitalDb[colName].createIndex({ A1Cresult: 1, readmitted: 1 });
 
 print("[OK] Daftar indeks aktif:");
 printjson(hospitalDb[colName].getIndexes());
