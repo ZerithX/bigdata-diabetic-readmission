@@ -15,6 +15,11 @@ pentaho/staging/*.csv
 pentaho/staging/*.json
 !pentaho/staging/.gitkeep
 
+# Log hasil eksekusi PDI lokal (tetap simpan log bukti simulasi error)
+pentaho/logs/*.csv
+!pentaho/logs/etl_error_rows_simulation.csv
+!pentaho/logs/.gitkeep
+
 # Temporary Pentaho / Java files
 *.log.tmp
 *.bak
