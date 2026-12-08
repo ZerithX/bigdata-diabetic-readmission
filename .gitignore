@@ -1,0 +1,21 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+
+# Archive duplikat
+dataset/*.zip
+
+# Output staging besar hasil eksekusi PDI lokal (cukup simpan sampel & log bukti)
+pentaho/output/*.csv
+pentaho/output/*.json
+!pentaho/output/.gitkeep
+
+# Temporary Pentaho / Java files
+*.log.tmp
+*.bak
+hs_err_pid*.log

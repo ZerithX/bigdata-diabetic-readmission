@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "description": "Physician Referral"
+  },
+  {
+    "id": 2,
+    "description": "Clinic Referral"
+  },
+  {
+    "id": 3,
+    "description": "HMO Referral"
+  },
+  {
+    "id": 4,
+    "description": "Transfer from a hospital"
+  },
+  {
+    "id": 5,
+    "description": "Transfer from a Skilled Nursing Facility (SNF)"
+  },
+  {
+    "id": 6,
+    "description": "Transfer from another health care facility"
+  },
+  {
+    "id": 7,
+    "description": "Emergency Room"
+  },
+  {
+    "id": 8,
+    "description": "Court/Law Enforcement"
+  },
+  {
+    "id": 9,
+    "description": "Unknown"
+  },
+  {
+    "id": 10,
+    "description": "Transfer from critial access hospital"
+  },
+  {
+    "id": 11,
+    "description": "Normal Delivery"
+  },
+  {
+    "id": 12,
+    "description": "Premature Delivery"
+  },
+  {
+    "id": 13,
+    "description": "Sick Baby"
+  },
+  {
+    "id": 14,
+    "description": "Extramural Birth"
+  },
+  {
+    "id": 15,
+    "description": "Unknown"
+  },
+  {
+    "id": 17,
+    "description": "Unknown"
+  },
+  {
+    "id": 18,
+    "description": "Transfer From Another Home Health Agency"
+  },
+  {
+    "id": 19,
+    "description": "Readmission to Same Home Health Agency"
+  },
+  {
+    "id": 20,
+    "description": "Unknown"
+  },
+  {
+    "id": 21,
+    "description": "Unknown"
+  },
+  {
+    "id": 22,
+    "description": "Transfer from hospital inpt/same fac reslt in a sep claim"
+  },
+  {
+    "id": 23,
+    "description": "Born inside this hospital"
+  },
+  {
+    "id": 24,
+    "description": "Born outside this hospital"
+  },
+  {
+    "id": 25,
+    "description": "Transfer from Ambulatory Surgery Center"
+  },
+  {
+    "id": 26,
+    "description": "Transfer from Hospice"
+  }
+]

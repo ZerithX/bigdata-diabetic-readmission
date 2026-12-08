@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "description": "Discharged to home"
+  },
+  {
+    "id": 2,
+    "description": "Discharged/transferred to another short term hospital"
+  },
+  {
+    "id": 3,
+    "description": "Discharged/transferred to SNF"
+  },
+  {
+    "id": 4,
+    "description": "Discharged/transferred to ICF"
+  },
+  {
+    "id": 5,
+    "description": "Discharged/transferred to another type of inpatient care institution"
+  },
+  {
+    "id": 6,
+    "description": "Discharged/transferred to home with home health service"
+  },
+  {
+    "id": 7,
+    "description": "Left AMA"
+  },
+  {
+    "id": 8,
+    "description": "Discharged/transferred to home under care of Home IV provider"
+  },
+  {
+    "id": 9,
+    "description": "Admitted as an inpatient to this hospital"
+  },
+  {
+    "id": 10,
+    "description": "Neonate discharged to another hospital for neonatal aftercare"
+  },
+  {
+    "id": 11,
+    "description": "Expired"
+  },
+  {
+    "id": 12,
+    "description": "Still patient or expected to return for outpatient services"
+  },
+  {
+    "id": 13,
+    "description": "Hospice / home"
+  },
+  {
+    "id": 14,
+    "description": "Hospice / medical facility"
+  },
+  {
+    "id": 15,
+    "description": "Discharged/transferred within this institution to Medicare approved swing bed"
+  },
+  {
+    "id": 16,
+    "description": "Discharged/transferred/referred another institution for outpatient services"
+  },
+  {
+    "id": 17,
+    "description": "Discharged/transferred/referred to this institution for outpatient services"
+  },
+  {
+    "id": 18,
+    "description": "Unknown"
+  },
+  {
+    "id": 19,
+    "description": "Expired at home. Medicaid only, hospice."
+  },
+  {
+    "id": 20,
+    "description": "Expired in a medical facility. Medicaid only, hospice."
+  },
+  {
+    "id": 21,
+    "description": "Expired, place unknown. Medicaid only, hospice."
+  },
+  {
+    "id": 22,
+    "description": "Discharged/transferred to another rehab fac including rehab units of a hospital ."
+  },
+  {
+    "id": 23,
+    "description": "Discharged/transferred to a long term care hospital."
+  },
+  {
+    "id": 24,
+    "description": "Discharged/transferred to a nursing facility certified under Medicaid but not certified under Medicare."
+  },
+  {
+    "id": 25,
+    "description": "Unknown"
+  },
+  {
+    "id": 26,
+    "description": "Unknown"
+  },
+  {
+    "id": 27,
+    "description": "Discharged/transferred to a federal health care facility."
+  },
+  {
+    "id": 28,
+    "description": "Discharged/transferred/referred to a psychiatric hospital of psychiatric distinct part unit of a hospital"
+  },
+  {
+    "id": 29,
+    "description": "Discharged/transferred to a Critical Access Hospital (CAH)."
+  },
+  {
+    "id": 30,
+    "description": "Discharged/transferred to another Type of Health Care Institution not Defined Elsewhere"
+  }
+]

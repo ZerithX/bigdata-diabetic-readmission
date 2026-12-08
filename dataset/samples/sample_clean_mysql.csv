@@ -1,0 +1,101 @@
+encounter_id,patient_nbr,race,gender,age,admission_type_id,admission_type_desc,discharge_disposition_id,discharge_disposition_desc,admission_source_id,admission_source_desc,time_in_hospital,payer_code,medical_specialty,num_lab_procedures,num_procedures,num_medications,number_outpatient,number_emergency,number_inpatient,diag_1,diag_2,diag_3,number_diagnoses,readmitted
+2278392,8222157,Caucasian,Female,[0-10),6,Unknown,25,Unknown,1,Physician Referral,1,Unknown,Pediatrics-Endocrinology,41,0,1,0,0,0,250.83,Unknown,Unknown,1,NO
+149190,55629189,Caucasian,Female,[10-20),1,Emergency,1,Discharged to home,7,Emergency Room,3,Unknown,Unknown,59,0,18,0,0,0,276,250.01,255,9,>30
+64410,86047875,AfricanAmerican,Female,[20-30),1,Emergency,1,Discharged to home,7,Emergency Room,2,Unknown,Unknown,11,5,13,2,0,1,648,250,V27,6,NO
+500364,82442376,Caucasian,Male,[30-40),1,Emergency,1,Discharged to home,7,Emergency Room,2,Unknown,Unknown,44,1,16,0,0,0,8,250.43,403,7,NO
+16680,42519267,Caucasian,Male,[40-50),1,Emergency,1,Discharged to home,7,Emergency Room,1,Unknown,Unknown,51,0,8,0,0,0,197,157,250,5,NO
+35754,82637451,Caucasian,Male,[50-60),2,Urgent,1,Discharged to home,2,Clinic Referral,3,Unknown,Unknown,31,6,16,0,0,0,414,411,250,9,>30
+55842,84259809,Caucasian,Male,[60-70),3,Elective,1,Discharged to home,2,Clinic Referral,4,Unknown,Unknown,70,1,21,0,0,0,414,411,V45,7,NO
+63768,114882984,Caucasian,Male,[70-80),1,Emergency,1,Discharged to home,7,Emergency Room,5,Unknown,Unknown,73,0,12,0,0,0,428,492,250,8,>30
+12522,48330783,Caucasian,Female,[80-90),2,Urgent,1,Discharged to home,4,Transfer from a hospital,13,Unknown,Unknown,68,2,28,0,0,0,398,427,38,8,NO
+15738,63555939,Caucasian,Female,[90-100),3,Elective,3,Discharged/transferred to SNF,4,Transfer from a hospital,12,Unknown,InternalMedicine,33,3,18,0,0,0,434,198,486,8,NO
+28236,89869032,AfricanAmerican,Female,[40-50),1,Emergency,1,Discharged to home,7,Emergency Room,9,Unknown,Unknown,47,2,17,0,0,0,250.7,403,996,9,>30
+36900,77391171,AfricanAmerican,Male,[60-70),2,Urgent,1,Discharged to home,4,Transfer from a hospital,7,Unknown,Unknown,62,0,11,0,0,0,157,288,197,7,<30
+40926,85504905,Caucasian,Female,[40-50),1,Emergency,3,Discharged/transferred to SNF,7,Emergency Room,7,Unknown,Family/GeneralPractice,60,0,15,0,1,0,428,250.43,250.6,8,<30
+42570,77586282,Caucasian,Male,[80-90),1,Emergency,6,Discharged/transferred to home with home health service,7,Emergency Room,10,Unknown,Family/GeneralPractice,55,1,31,0,0,0,428,411,427,8,NO
+62256,49726791,AfricanAmerican,Female,[60-70),3,Elective,1,Discharged to home,2,Clinic Referral,1,Unknown,Unknown,49,5,2,0,0,0,518,998,627,8,>30
+73578,86328819,AfricanAmerican,Male,[60-70),1,Emergency,3,Discharged/transferred to SNF,7,Emergency Room,12,Unknown,Unknown,75,5,13,0,0,0,999,507,996,9,NO
+77076,92519352,AfricanAmerican,Male,[50-60),1,Emergency,1,Discharged to home,7,Emergency Room,4,Unknown,Unknown,45,4,17,0,0,0,410,411,414,8,<30
+84222,108662661,Caucasian,Female,[50-60),1,Emergency,1,Discharged to home,7,Emergency Room,3,Unknown,Cardiology,29,0,11,0,0,0,682,174,250,3,NO
+89682,107389323,AfricanAmerican,Male,[70-80),1,Emergency,1,Discharged to home,7,Emergency Room,5,Unknown,Unknown,35,5,23,0,0,0,402,425,416,9,>30
+148530,69422211,Unknown,Male,[70-80),3,Elective,6,Discharged/transferred to home with home health service,2,Clinic Referral,6,Unknown,Unknown,42,2,23,0,0,0,737,427,714,8,NO
+150006,22864131,Unknown,Female,[50-60),2,Urgent,1,Discharged to home,4,Transfer from a hospital,2,Unknown,Unknown,66,1,19,0,0,0,410,427,428,7,NO
+150048,21239181,Unknown,Male,[60-70),2,Urgent,1,Discharged to home,4,Transfer from a hospital,2,Unknown,Unknown,36,2,11,0,0,0,572,456,427,6,NO
+182796,63000108,AfricanAmerican,Female,[70-80),2,Urgent,1,Discharged to home,4,Transfer from a hospital,2,Unknown,Unknown,47,0,12,0,0,0,410,401,582,8,NO
+183930,107400762,Caucasian,Female,[80-90),2,Urgent,6,Discharged/transferred to home with home health service,1,Physician Referral,11,Unknown,Unknown,42,2,19,0,0,0,V57,715,V43,8,>30
+216156,62718876,AfricanAmerican,Female,[70-80),3,Elective,1,Discharged to home,2,Clinic Referral,3,Unknown,Unknown,19,4,18,0,0,0,189,496,427,6,NO
+221634,21861756,Other,Female,[50-60),1,Emergency,1,Discharged to home,7,Emergency Room,1,Unknown,Unknown,33,0,7,0,0,0,786,401,250,3,NO
+236316,40523301,Caucasian,Male,[80-90),1,Emergency,3,Discharged/transferred to SNF,7,Emergency Room,6,Unknown,Cardiology,64,3,18,0,0,0,427,428,414,7,NO
+248916,115196778,Caucasian,Female,[50-60),1,Emergency,1,Discharged to home,1,Physician Referral,2,Unknown,Surgery-General,25,2,11,0,0,0,996,585,250.01,3,>30
+250872,41606064,Caucasian,Male,[20-30),2,Urgent,1,Discharged to home,2,Clinic Referral,10,Unknown,Unknown,53,0,20,0,0,0,277,250.02,263,6,>30
+252822,18196434,Caucasian,Female,[80-90),1,Emergency,2,Discharged/transferred to another short term hospital,7,Emergency Room,5,Unknown,Cardiology,52,0,14,0,0,0,428,410,414,8,>30
+253380,56480238,AfricanAmerican,Female,[60-70),1,Emergency,1,Discharged to home,7,Emergency Room,6,Unknown,Unknown,87,0,18,0,0,0,584,496,250.42,9,NO
+253722,96664626,AfricanAmerican,Male,[70-80),1,Emergency,5,Discharged/transferred to another type of inpatient care institution,7,Emergency Room,1,Unknown,Unknown,53,0,10,0,0,0,462,250.01,276,8,>30
+260166,80845353,Caucasian,Female,[70-80),1,Emergency,1,Discharged to home,7,Emergency Room,6,Unknown,Family/GeneralPractice,27,0,16,0,0,0,996,999,250.01,8,>30
+293058,114715242,Caucasian,Male,[60-70),2,Urgent,6,Discharged/transferred to home with home health service,2,Clinic Referral,5,Unknown,Unknown,37,0,18,0,0,0,473,996,482,8,>30
+325848,63023292,Caucasian,Female,[60-70),1,Emergency,1,Discharged to home,7,Emergency Room,2,Unknown,Cardiology,41,0,11,0,0,0,411,250.01,401,6,>30
+325866,98427861,Caucasian,Female,[70-80),3,Elective,1,Discharged to home,2,Clinic Referral,3,Unknown,Unknown,33,1,8,0,0,0,174,135,250,5,NO
+326028,112002975,Caucasian,Female,[60-70),1,Emergency,1,Discharged to home,7,Emergency Room,4,Unknown,Unknown,33,0,12,0,0,0,486,244,250,3,>30
+358776,101002446,Caucasian,Male,[70-80),1,Emergency,6,Discharged/transferred to home with home health service,7,Emergency Room,7,Unknown,Unknown,47,2,22,0,0,0,998,41,414,8,NO
+377268,104672268,Caucasian,Male,[50-60),2,Urgent,1,Discharged to home,2,Clinic Referral,1,Unknown,Unknown,44,1,15,0,0,0,996,403,250.41,9,>30
+383430,80588529,Caucasian,Female,[70-80),1,Emergency,2,Discharged/transferred to another short term hospital,7,Emergency Room,1,Unknown,Cardiology,28,0,15,0,0,0,414,411,250.01,4,>30
+419304,99715041,Caucasian,Male,[40-50),2,Urgent,1,Discharged to home,2,Clinic Referral,7,Unknown,Unknown,36,2,9,0,0,0,511,571,585,5,>30
+421194,96435585,Caucasian,Female,[70-80),2,Urgent,1,Discharged to home,1,Physician Referral,13,Unknown,Unknown,48,2,18,0,0,1,V57,276,781,8,>30
+449142,66274866,Caucasian,Male,[50-60),1,Emergency,1,Discharged to home,7,Emergency Room,3,Unknown,Family/GeneralPractice,59,0,11,0,0,0,428,496,278,6,>30
+464994,106936875,Caucasian,Female,[40-50),3,Elective,1,Discharged to home,2,Clinic Referral,2,Unknown,Unknown,10,3,8,0,0,0,626,250.01,998,5,NO
+486156,86240259,Caucasian,Female,[70-80),3,Elective,5,Discharged/transferred to another type of inpatient care institution,4,Transfer from a hospital,9,Unknown,InternalMedicine,25,3,16,0,0,2,428,427,250.01,7,<30
+498030,51838164,Caucasian,Male,[70-80),3,Elective,3,Discharged/transferred to SNF,4,Transfer from a hospital,9,Unknown,Unknown,2,0,12,0,0,1,295,599,250,3,NO
+537834,90097839,Caucasian,Male,[50-60),3,Elective,1,Discharged to home,2,Clinic Referral,6,Unknown,Unknown,65,5,19,0,0,0,414,424,428,9,NO
+544194,34997814,Caucasian,Male,[60-70),2,Urgent,6,Discharged/transferred to home with home health service,4,Transfer from a hospital,11,Unknown,Unknown,67,2,25,0,0,0,428,491,427,9,NO
+550098,21820806,AfricanAmerican,Male,[50-60),2,Urgent,1,Discharged to home,2,Clinic Referral,4,Unknown,Unknown,40,1,14,0,0,0,196,198,197,9,<30
+584136,72200358,Caucasian,Male,[70-80),3,Elective,1,Discharged to home,2,Clinic Referral,5,Unknown,Unknown,44,5,13,0,0,0,998,553,568,9,>30
+590346,37746639,AfricanAmerican,Female,[40-50),1,Emergency,6,Discharged/transferred to home with home health service,7,Emergency Room,8,Unknown,Unknown,55,2,17,0,0,0,250.6,707,682,9,>30
+591996,58497651,AfricanAmerican,Female,[50-60),1,Emergency,1,Discharged to home,7,Emergency Room,1,Unknown,Unknown,53,0,11,1,0,0,786,427,278,9,>30
+604188,113848434,Unknown,Female,[60-70),3,Elective,1,Discharged to home,2,Clinic Referral,4,Unknown,Unknown,54,4,4,0,0,0,618,997,618,9,NO
+623880,17928900,Caucasian,Female,[60-70),2,Urgent,1,Discharged to home,2,Clinic Referral,6,Unknown,Unknown,58,3,14,0,0,0,182,286,250.02,9,NO
+630342,93232917,AfricanAmerican,Female,[50-60),3,Elective,6,Discharged/transferred to home with home health service,2,Clinic Referral,9,Unknown,Unknown,37,2,19,0,0,1,250.7,440,403,4,>30
+654918,3146373,Caucasian,Male,[40-50),2,Urgent,1,Discharged to home,2,Clinic Referral,1,Unknown,Unknown,36,1,9,0,0,0,845,493,305,6,NO
+669954,56714769,AfricanAmerican,Female,[80-90),2,Urgent,6,Discharged/transferred to home with home health service,4,Transfer from a hospital,7,Unknown,Unknown,58,1,21,0,0,0,423,242,428,9,NO
+676416,71778564,Caucasian,Male,[70-80),3,Elective,6,Discharged/transferred to home with home health service,4,Transfer from a hospital,7,Unknown,Unknown,2,1,8,0,0,1,808,70,250.01,5,>30
+676422,63754317,AfricanAmerican,Female,[70-80),1,Emergency,1,Discharged to home,7,Emergency Room,4,Unknown,Unknown,48,2,15,0,1,0,250.4,V45,403,9,>30
+679722,94994802,Caucasian,Male,[50-60),1,Emergency,2,Discharged/transferred to another short term hospital,7,Emergency Room,4,Unknown,Cardiology,45,0,16,0,0,0,414,411,428,8,>30
+682494,64729746,AfricanAmerican,Female,[40-50),1,Emergency,3,Discharged/transferred to SNF,7,Emergency Room,3,Unknown,Unknown,64,0,15,0,0,1,428,250.03,707,9,>30
+685086,24370299,Caucasian,Male,[80-90),1,Emergency,3,Discharged/transferred to SNF,7,Emergency Room,4,Unknown,Unknown,57,0,17,0,0,0,722,357,496,9,NO
+713268,58231314,Unknown,Female,[90-100),2,Urgent,3,Discharged/transferred to SNF,2,Clinic Referral,8,Unknown,Unknown,43,3,18,0,0,0,250.7,440,715,9,>30
+715086,3376278,Caucasian,Male,[10-20),1,Emergency,5,Discharged/transferred to another type of inpatient care institution,7,Emergency Room,1,Unknown,Unknown,51,0,4,0,0,0,250.11,Unknown,Unknown,1,NO
+792402,83775519,Caucasian,Female,[80-90),2,Urgent,1,Discharged to home,4,Transfer from a hospital,2,Unknown,Unknown,25,1,10,0,0,0,410,424,414,7,NO
+796152,23043240,Caucasian,Female,[50-60),2,Urgent,1,Discharged to home,4,Transfer from a hospital,2,Unknown,Unknown,32,3,11,0,0,0,414,424,424,9,<30
+833424,74447460,Caucasian,Female,[50-60),2,Urgent,1,Discharged to home,2,Clinic Referral,6,Unknown,Unknown,55,2,7,0,0,0,784,511,518,8,>30
+870294,95075649,Caucasian,Female,[70-80),1,Emergency,6,Discharged/transferred to home with home health service,7,Emergency Room,7,Unknown,Unknown,75,2,22,0,0,0,707,428,403,7,<30
+881016,55152216,Caucasian,Male,[50-60),1,Emergency,1,Discharged to home,7,Emergency Room,12,Unknown,Unknown,83,2,32,0,0,0,189,403,V45,9,>30
+922080,22655295,Caucasian,Male,[60-70),2,Urgent,1,Discharged to home,4,Transfer from a hospital,4,Unknown,Unknown,31,0,14,0,0,0,440,250.03,582,7,>30
+927786,60679647,Caucasian,Female,[70-80),3,Elective,1,Discharged to home,1,Physician Referral,14,Unknown,Surgery-General,28,3,28,0,0,0,151,196,553,8,NO
+955884,93196251,Caucasian,Female,[70-80),1,Emergency,3,Discharged/transferred to SNF,7,Emergency Room,5,Unknown,Cardiology,34,0,17,0,0,1,414,411,276,7,>30
+961464,105366150,Caucasian,Female,[70-80),1,Emergency,1,Discharged to home,7,Emergency Room,4,Unknown,Cardiology,51,0,9,0,0,0,414,411,250,4,>30
+964548,106469577,AfricanAmerican,Male,[60-70),1,Emergency,1,Discharged to home,7,Emergency Room,1,Unknown,Unknown,58,1,12,0,0,0,786,396,414,6,>30
+1050294,100113975,Caucasian,Female,[60-70),3,Elective,3,Discharged/transferred to SNF,1,Physician Referral,3,Unknown,Orthopedics,57,1,21,0,0,0,715,250.01,401,6,<30
+1070256,23043240,Caucasian,Female,[50-60),2,Urgent,1,Discharged to home,4,Transfer from a hospital,3,Unknown,Unknown,41,4,20,0,0,1,414,411,250,7,>30
+1072554,114039603,Caucasian,Male,[70-80),3,Elective,1,Discharged to home,2,Clinic Referral,3,Unknown,Unknown,29,1,7,0,0,0,427,424,250,9,NO
+1077924,21820806,AfricanAmerican,Male,[50-60),1,Emergency,6,Discharged/transferred to home with home health service,7,Emergency Room,3,Unknown,Unknown,52,0,13,0,0,2,198,197,197,9,NO
+1079592,101707335,Caucasian,Female,[50-60),1,Emergency,7,Left AMA,7,Emergency Room,5,Unknown,Unknown,58,0,16,1,0,1,998,250.01,424,7,>30
+1110420,96190083,Caucasian,Male,[60-70),1,Emergency,1,Discharged to home,7,Emergency Room,1,Unknown,Unknown,59,0,10,0,0,0,564,414,794,7,NO
+1115640,76197258,Other,Male,[60-70),2,Urgent,1,Discharged to home,4,Transfer from a hospital,5,Unknown,Unknown,64,4,14,0,0,0,414,428,585,9,>30
+1119858,68661747,Caucasian,Male,[40-50),1,Emergency,1,Discharged to home,7,Emergency Room,3,Unknown,Cardiology,39,0,13,0,0,0,414,411,428,7,>30
+1136472,64494171,Caucasian,Female,[40-50),3,Elective,1,Discharged to home,2,Clinic Referral,4,Unknown,Unknown,69,5,25,0,0,0,414,250.52,411,6,>30
+1139226,73921680,Unknown,Male,[60-70),2,Urgent,3,Discharged/transferred to SNF,2,Clinic Referral,3,Unknown,Unknown,10,1,19,0,0,0,812,496,250,7,NO
+1157454,57857994,AfricanAmerican,Male,[60-70),2,Urgent,1,Discharged to home,4,Transfer from a hospital,7,Unknown,Unknown,69,5,16,0,0,0,428,425,250.02,8,>30
+1157574,91181331,Caucasian,Male,[40-50),3,Elective,1,Discharged to home,2,Clinic Referral,4,Unknown,Unknown,38,1,17,0,0,1,250.7,440,V42,9,>30
+1161024,20830941,Caucasian,Female,[70-80),1,Emergency,2,Discharged/transferred to another short term hospital,7,Emergency Room,5,Unknown,Cardiology,36,0,14,0,0,0,410,424,250,5,>30
+1185942,54746082,Caucasian,Male,[70-80),2,Urgent,6,Discharged/transferred to home with home health service,2,Clinic Referral,8,Unknown,Unknown,47,3,21,0,0,1,398,276,427,9,>30
+1186980,91370916,AfricanAmerican,Male,[40-50),2,Urgent,1,Discharged to home,2,Clinic Referral,4,Unknown,Unknown,27,0,12,0,0,1,996,250,401,5,>30
+1193868,101334321,AfricanAmerican,Female,[50-60),2,Urgent,1,Discharged to home,2,Clinic Referral,1,Unknown,Unknown,34,1,6,0,0,0,997,577,401,4,>30
+1194678,22997880,AfricanAmerican,Female,[60-70),1,Emergency,6,Discharged/transferred to home with home health service,7,Emergency Room,6,Unknown,Unknown,65,3,18,0,0,0,403,535,531,9,>30
+1195056,79549353,Caucasian,Male,[70-80),2,Urgent,1,Discharged to home,2,Clinic Referral,1,Unknown,Unknown,19,2,8,0,0,0,996,413,414,9,>30
+1195548,106343838,Caucasian,Female,[70-80),1,Emergency,3,Discharged/transferred to SNF,7,Emergency Room,5,Unknown,Family/GeneralPractice,64,0,21,0,0,1,38,428,427,8,>30
+1212006,84981816,Caucasian,Male,[70-80),1,Emergency,1,Discharged to home,7,Emergency Room,3,Unknown,Unknown,55,4,23,0,0,1,414,411,511,9,NO
+1257282,84488562,Other,Female,[50-60),1,Emergency,1,Discharged to home,7,Emergency Room,2,Unknown,Surgery-General,53,0,6,0,0,0,590,250.01,401,3,NO
+1260216,92117574,Unknown,Male,[30-40),2,Urgent,6,Discharged/transferred to home with home health service,4,Transfer from a hospital,6,Unknown,Unknown,72,2,16,0,0,1,556,285,250,5,>30
+1262736,50253120,Caucasian,Female,[30-40),2,Urgent,1,Discharged to home,4,Transfer from a hospital,3,Unknown,Unknown,22,1,17,0,0,0,786,413,414,8,NO
+1270524,67897251,Caucasian,Male,[60-70),1,Emergency,2,Discharged/transferred to another short term hospital,7,Emergency Room,1,Unknown,Unknown,59,0,12,0,0,0,411,401,490,7,NO
+1274802,71003736,AfricanAmerican,Female,[70-80),1,Emergency,1,Discharged to home,7,Emergency Room,3,Unknown,Unknown,31,2,11,0,0,0,578,53,562,9,NO
+1414158,48925980,Caucasian,Male,[80-90),1,Emergency,6,Discharged/transferred to home with home health service,7,Emergency Room,2,Unknown,Cardiology,34,0,9,0,0,0,707,780,250.8,7,>30

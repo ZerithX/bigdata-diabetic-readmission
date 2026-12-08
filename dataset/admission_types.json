@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "description": "Emergency"
+  },
+  {
+    "id": 2,
+    "description": "Urgent"
+  },
+  {
+    "id": 3,
+    "description": "Elective"
+  },
+  {
+    "id": 4,
+    "description": "Newborn"
+  },
+  {
+    "id": 5,
+    "description": "Unknown"
+  },
+  {
+    "id": 6,
+    "description": "Unknown"
+  },
+  {
+    "id": 7,
+    "description": "Trauma Center"
+  },
+  {
+    "id": 8,
+    "description": "Unknown"
+  }
+]
